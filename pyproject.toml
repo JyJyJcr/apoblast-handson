@@ -1,0 +1,10 @@
+[project]
+name = "apoblast-handson"
+version = "0.1.0"
+description = "hands-on for apoblast"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "apoblast @ git+https://github.com/JyJyJcr/apoblast.git@main",
+    "ipykernel>=6.29.5",
+]
