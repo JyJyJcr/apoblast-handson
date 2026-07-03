@@ -1,0 +1,296 @@
+% Encoding: UTF-8
+
+@article{brunton2016sindy,
+  author   = {Steven L. Brunton  and Joshua L. Proctor  and J. Nathan Kutz },
+  title    = {Discovering governing equations from data by sparse identification of nonlinear dynamical systems},
+  journal  = {Proceedings of the National Academy of Sciences},
+  volume   = {113},
+  number   = {15},
+  pages    = {3932-3937},
+  year     = {2016},
+  doi      = {10.1073/pnas.1517384113},
+  url      = {https://www.pnas.org/doi/abs/10.1073/pnas.1517384113},
+  eprint   = {https://www.pnas.org/doi/pdf/10.1073/pnas.1517384113},
+  abstract = {Understanding dynamic constraints and balances in nature has facilitated rapid development of knowledge and enabled technology, including aircraft, combustion engines, satellites, and electrical power. This work develops a novel framework to discover governing equations underlying a dynamical system simply from data measurements, leveraging advances in sparsity techniques and machine learning. The resulting models are parsimonious, balancing model complexity with descriptive ability while avoiding overfitting. There are many critical data-driven problems, such as understanding cognition from neural recordings, inferring climate patterns, determining stability of financial markets, predicting and suppressing the spread of disease, and controlling turbulence for greener transportation and energy. With abundant data and elusive laws, data-driven discovery of dynamics will continue to play an important role in these efforts. Extracting governing equations from data is a central challenge in many diverse areas of science and engineering. Data are abundant whereas models often remain elusive, as in climate science, neuroscience, ecology, finance, and epidemiology, to name only a few examples. In this work, we combine sparsity-promoting techniques and machine learning with nonlinear dynamical systems to discover governing equations from noisy measurement data. The only assumption about the structure of the model is that there are only a few important terms that govern the dynamics, so that the equations are sparse in the space of possible functions; this assumption holds for many physical systems in an appropriate basis. In particular, we use sparse regression to determine the fewest terms in the dynamic governing equations required to accurately represent the data. This results in parsimonious models that balance accuracy with model complexity to avoid overfitting. We demonstrate the algorithm on a wide range of problems, from simple canonical systems, including linear and nonlinear oscillators and the chaotic Lorenz system, to the fluid vortex shedding behind an obstacle. The fluid example illustrates the ability of this method to discover the underlying dynamics of a system that took experts in the community nearly 30 years to resolve. We also show that this method generalizes to parameterized systems and systems that are time-varying or have external forcing.}
+}
+
+@article{rudy2017pdefind,
+  author   = {Samuel H. Rudy  and Steven L. Brunton  and Joshua L. Proctor  and J. Nathan Kutz },
+  title    = {Data-driven discovery of partial differential equations},
+  journal  = {Science Advances},
+  volume   = {3},
+  number   = {4},
+  pages    = {e1602614},
+  year     = {2017},
+  doi      = {10.1126/sciadv.1602614},
+  url      = {https://www.science.org/doi/abs/10.1126/sciadv.1602614},
+  eprint   = {https://www.science.org/doi/pdf/10.1126/sciadv.1602614},
+  abstract = {Researchers propose sparse regression for identifying governing partial differential equations for spatiotemporal systems. We propose a sparse regression method capable of discovering the governing partial differential equation(s) of a given system by time series measurements in the spatial domain. The regression framework relies on sparsity-promoting techniques to select the nonlinear and partial derivative terms of the governing equations that most accurately represent the data, bypassing a combinatorially large search through all possible candidate models. The method balances model complexity and regression accuracy by selecting a parsimonious model via Pareto analysis. Time series measurements can be made in an Eulerian framework, where the sensors are fixed spatially, or in a Lagrangian framework, where the sensors move with the dynamics. The method is computationally efficient, robust, and demonstrated to work on a variety of canonical problems spanning a number of scientific domains including Navier-Stokes, the quantum harmonic oscillator, and the diffusion equation. Moreover, the method is capable of disambiguating between potentially nonunique dynamical terms by using multiple time series taken with different initial data. Thus, for a traveling wave, the method can distinguish between a linear wave equation and the Korteweg–de Vries equation, for instance. The method provides a promising new technique for discovering governing equations and physical laws in parameterized spatiotemporal systems, where first-principles derivations are intractable.}
+}
+
+@article{schmidt2009distilling,
+  author   = {Michael Schmidt  and Hod Lipson },
+  title    = {Distilling Free-Form Natural Laws from Experimental Data},
+  journal  = {Science},
+  volume   = {324},
+  number   = {5923},
+  pages    = {81-85},
+  year     = {2009},
+  doi      = {10.1126/science.1165893},
+  url      = {https://www.science.org/doi/abs/10.1126/science.1165893},
+  eprint   = {https://www.science.org/doi/pdf/10.1126/science.1165893},
+  abstract = {For centuries, scientists have attempted to identify and document analytical laws that underlie physical phenomena in nature. Despite the prevalence of computing power, the process of finding natural laws and their corresponding equations has resisted automation. A key challenge to finding analytic relations automatically is defining algorithmically what makes a correlation in observed data important and insightful. We propose a principle for the identification of nontriviality. We demonstrated this approach by automatically searching motion-tracking data captured from various physical systems, ranging from simple harmonic oscillators to chaotic double-pendula. Without any prior knowledge about physics, kinematics, or geometry, the algorithm discovered Hamiltonians, Lagrangians, and other laws of geometric and momentum conservation. The discovery rate accelerated as laws found for simpler systems were used to bootstrap explanations for more complex systems, gradually uncovering the “alphabet” used to describe those systems.}
+}
+
+
+@article{raissi2019pinns,
+  title    = {Physics-informed neural networks: A deep learning framework for solving forward and inverse problems involving nonlinear partial differential equations},
+  journal  = {Journal of Computational Physics},
+  volume   = {378},
+  pages    = {686-707},
+  year     = {2019},
+  issn     = {0021-9991},
+  doi      = {https://doi.org/10.1016/j.jcp.2018.10.045},
+  url      = {https://www.sciencedirect.com/science/article/pii/S0021999118307125},
+  author   = {M. Raissi and P. Perdikaris and G.E. Karniadakis},
+  keywords = {Data-driven scientific computing, Machine learning, Predictive modeling, Runge–Kutta methods, Nonlinear dynamics},
+  abstract = {We introduce physics-informed neural networks – neural networks that are trained to solve supervised learning tasks while respecting any given laws of physics described by general nonlinear partial differential equations. In this work, we present our developments in the context of solving two main classes of problems: data-driven solution and data-driven discovery of partial differential equations. Depending on the nature and arrangement of the available data, we devise two distinct types of algorithms, namely continuous time and discrete time models. The first type of models forms a new family of data-efficient spatio-temporal function approximators, while the latter type allows the use of arbitrarily accurate implicit Runge–Kutta time stepping schemes with unlimited number of stages. The effectiveness of the proposed framework is demonstrated through a collection of classical problems in fluids, quantum mechanics, reaction–diffusion systems, and the propagation of nonlinear shallow-water waves.}
+}
+
+@article{udrescu2020aifeynman,
+  author   = {Silviu-Marian Udrescu  and Max Tegmark },
+  title    = {AI Feynman: A physics-inspired method for symbolic regression},
+  journal  = {Science Advances},
+  volume   = {6},
+  number   = {16},
+  pages    = {eaay2631},
+  year     = {2020},
+  doi      = {10.1126/sciadv.aay2631},
+  url      = {https://www.science.org/doi/abs/10.1126/sciadv.aay2631},
+  eprint   = {https://www.science.org/doi/pdf/10.1126/sciadv.aay2631},
+  abstract = {Our physics-inspired algorithm for symbolic regression is able to discover complex physics equations from mere tables of numbers. A core challenge for both physics and artificial intelligence (AI) is symbolic regression: finding a symbolic expression that matches data from an unknown function. Although this problem is likely to be NP-hard in principle, functions of practical interest often exhibit symmetries, separability, compositionality, and other simplifying properties. In this spirit, we develop a recursive multidimensional symbolic regression algorithm that combines neural network fitting with a suite of physics-inspired techniques. We apply it to 100 equations from the Feynman Lectures on Physics, and it discovers all of them, while previous publicly available software cracks only 71; for a more difficult physics-based test set, we improve the state-of-the-art success rate from 15 to 90\%.}
+}
+
+@inproceedings{long2017pdenet,
+  title     = {{PDE}-Net: Learning {PDE}s from Data},
+  author    = {Long, Zichao and Lu, Yiping and Ma, Xianzhong and Dong, Bin},
+  booktitle = {Proceedings of the 35th International Conference on Machine Learning},
+  pages     = {3208--3216},
+  year      = {2018},
+  editor    = {Dy, Jennifer and Krause, Andreas},
+  volume    = {80},
+  series    = {Proceedings of Machine Learning Research},
+  month     = {10--15 Jul},
+  publisher = {PMLR},
+  pdf       = {http://proceedings.mlr.press/v80/long18a/long18a.pdf},
+  url       = {https://proceedings.mlr.press/v80/long18a.html},
+  abstract  = {Partial differential equations (PDEs) play a prominent role in many disciplines of science and engineering. PDEs are commonly derived based on empirical observations. However, with the rapid development of sensors, computational power, and data storage in the past decade, huge quantities of data can be easily collected and efficiently stored. Such vast quantity of data offers new opportunities for data-driven discovery of physical laws. Inspired by the latest development of neural network designs in deep learning, we propose a new feed-forward deep network, called PDE-Net, to fulfill two objectives at the same time: to accurately predict dynamics of complex systems and to uncover the underlying hidden PDE models. Comparing with existing approaches, our approach has the most flexibility by learning both differential operators and the nonlinear response function of the underlying PDE model. A special feature of the proposed PDE-Net is that all filters are properly constrained, which enables us to easily identify the governing PDE models while still maintaining the expressive and predictive power of the network. These constrains are carefully designed by fully exploiting the relation between the orders of differential operators and the orders of sum rules of filters (an important concept originated from wavelet theory). Numerical experiments show that the PDE-Net has the potential to uncover the hidden PDE of the observed dynamics, and predict the dynamical behavior for a relatively long time, even in a noisy environment.}
+}
+
+@article{kardar1986kpz,
+  title     = {Dynamic Scaling of Growing Interfaces},
+  author    = {Kardar, Mehran and Parisi, Giorgio and Zhang, Yi-Cheng},
+  journal   = {Phys. Rev. Lett.},
+  volume    = {56},
+  issue     = {9},
+  pages     = {889--892},
+  numpages  = {0},
+  year      = {1986},
+  month     = {Mar},
+  publisher = {American Physical Society},
+  doi       = {10.1103/PhysRevLett.56.889},
+  url       = {https://link.aps.org/doi/10.1103/PhysRevLett.56.889}
+}
+
+@article{toner1995flocks,
+  title     = {Long-Range Order in a Two-Dimensional Dynamical $\mathrm{XY}$ Model: How Birds Fly Together},
+  author    = {Toner, John and Tu, Yuhai},
+  journal   = {Phys. Rev. Lett.},
+  volume    = {75},
+  issue     = {23},
+  pages     = {4326--4329},
+  numpages  = {0},
+  year      = {1995},
+  month     = {Dec},
+  publisher = {American Physical Society},
+  doi       = {10.1103/PhysRevLett.75.4326},
+  url       = {https://link.aps.org/doi/10.1103/PhysRevLett.75.4326}
+}
+
+@article{toner1998flocking,
+  title     = {Flocks, herds, and schools: A quantitative theory of flocking},
+  author    = {Toner, John and Tu, Yuhai},
+  journal   = {Phys. Rev. E},
+  volume    = {58},
+  issue     = {4},
+  pages     = {4828--4858},
+  numpages  = {0},
+  year      = {1998},
+  month     = {Oct},
+  publisher = {American Physical Society},
+  doi       = {10.1103/PhysRevE.58.4828},
+  url       = {https://link.aps.org/doi/10.1103/PhysRevE.58.4828}
+}
+
+@article{toner2012reanalysis,
+  title     = {Reanalysis of the hydrodynamic theory of fluid, polar-ordered flocks},
+  author    = {Toner, John},
+  journal   = {Phys. Rev. E},
+  volume    = {86},
+  issue     = {3},
+  pages     = {031918},
+  numpages  = {9},
+  year      = {2012},
+  month     = {Sep},
+  publisher = {American Physical Society},
+  doi       = {10.1103/PhysRevE.86.031918},
+  url       = {https://link.aps.org/doi/10.1103/PhysRevE.86.031918}
+}
+
+@article{marchetti2013hydrodynamics,
+  author  = {Marchetti, M. Cristina and Joanny, J. F. and Ramaswamy, Sriram and Liverpool, T. B. and Prost, Jacques and Rao, Madan and Simha, R. A.},
+  title   = {Hydrodynamics of soft active matter},
+  journal = {Reviews of Modern Physics},
+  volume  = {85},
+  number  = {3},
+  pages   = {1143--1189},
+  year    = {2013},
+  doi     = {10.1103/RevModPhys.85.1143}
+}
+
+
+@article{sympy,
+  title    = {SymPy: symbolic computing in Python},
+  author   = {Meurer, Aaron and Smith, Christopher P. and Paprocki, Mateusz and \v{C}ert\'{i}k, Ond\v{r}ej and Kirpichev, Sergey B. and Rocklin, Matthew and Kumar, AMiT and Ivanov, Sergiu and Moore, Jason K. and Singh, Sartaj and Rathnayake, Thilina and Vig, Sean and Granger, Brian E. and Muller, Richard P. and Bonazzi, Francesco and Gupta, Harsh and Vats, Shivam and Johansson, Fredrik and Pedregosa, Fabian and Curry, Matthew J. and Terrel, Andy R. and Rou\v{c}ka, \v{S}t\v{e}p\'{a}n and Saboo, Ashutosh and Fernando, Isuru and Kulal, Sumith and Cimrman, Robert and Scopatz, Anthony},
+  year     = 2017,
+  month    = jan,
+  keywords = {Python, Computer algebra system, Symbolics},
+  abstract = {
+              SymPy is an open source computer algebra system written in pure Python. It is built with a focus on extensibility and ease of use, through both interactive and programmatic applications. These characteristics have led SymPy to become a popular symbolic library for the scientific Python ecosystem. This paper presents the architecture of SymPy, a description of its features, and a discussion of select submodules. The supplementary material provide additional examples and further outline details of the architecture and features of SymPy.
+              },
+  volume   = 3,
+  pages    = {e103},
+  journal  = {PeerJ Computer Science},
+  issn     = {2376-5992},
+  url      = {https://doi.org/10.7717/peerj-cs.103},
+  doi      = {10.7717/peerj-cs.103}
+}
+
+@article{takeuchi201877kpz,
+  title    = {An appetizer to modern developments on the Kardar–Parisi–Zhang universality class},
+  journal  = {Physica A: Statistical Mechanics and its Applications},
+  volume   = {504},
+  pages    = {77-105},
+  year     = {2018},
+  note     = {Lecture Notes of the 14th International Summer School on Fundamental Problems in Statistical Physics},
+  issn     = {0378-4371},
+  doi      = {https://doi.org/10.1016/j.physa.2018.03.009},
+  url      = {https://www.sciencedirect.com/science/article/pii/S0378437118303170},
+  author   = {Kazumasa A. Takeuchi},
+  keywords = {Kardar–Parisi–Zhang universality class, Interface growth, Exact solution, Tracy–Widom distribution, Random matrix theory, Integrable system, Exclusion process},
+  abstract = {The Kardar–Parisi–Zhang (KPZ) universality class describes a broad range of non-equilibrium fluctuations, including those of growing interfaces, directed polymers and particle transport, to name but a few. Since the year 2000, our understanding of the one-dimensional KPZ class has been completely renewed by mathematical physics approaches based on exact solutions. Mathematical physics has played a central role since then, leading to a myriad of new developments, but their implications are clearly not limited to mathematics — as a matter of fact, it can also be studied experimentally. The aim of these lecture notes is to provide an introduction to the field that is accessible to non-specialists, reviewing basic properties of the KPZ class and highlighting main physical outcomes of mathematical developments since the year 2000. It is written in a brief and self-contained manner, with emphasis put on physical intuitions and implications, while only a small (and mostly not the latest) fraction of mathematical developments could be covered. Liquid-crystal experiments by the author and coworkers are also reviewed.}
+}
+
+@book{Saunders1989jet,
+  place      = {Cambridge},
+  series     = {London Mathematical Society Lecture Note Series},
+  title      = {The Geometry of Jet Bundles},
+  publisher  = {Cambridge University Press},
+  author     = {Saunders, D. J.},
+  year       = {1989},
+  collection = {London Mathematical Society Lecture Note Series}
+}
+
+@inbook{Wang2018inverse,
+  author    = {Wang, Guorong
+               and Wei, Yimin
+               and Qiao, Sanzheng},
+  title     = {Equation Solving Generalized Inverses},
+  booktitle = {Generalized Inverses: Theory and Computations},
+  year      = {2018},
+  publisher = {Springer Singapore},
+  address   = {Singapore},
+  pages     = {1--64},
+  abstract  = {There are various ways to introduce the generalized inverses. We introduce them by considering the problem of solving systems of linear equations.},
+  isbn      = {978-981-13-0146-9},
+  doi       = {10.1007/978-981-13-0146-9_1},
+  url       = {https://doi.org/10.1007/978-981-13-0146-9_1}
+}
+
+@misc{mylib,
+  author       = {Yokokura, Junya},
+  title        = {apoblast: A Priori Operator-Based Linear Algorithm for Symmetric Terms},
+  year         = {2026},
+  publisher    = {GitHub},
+  journal      = {GitHub repository},
+  howpublished = {\url{https://github.com/JyJyJcr/apoblast}}
+}
+
+
+@article{Karniadakis2021,
+  author   = {Karniadakis, George Em
+              and Kevrekidis, Ioannis G.
+              and Lu, Lu
+              and Perdikaris, Paris
+              and Wang, Sifan
+              and Yang, Liu},
+  title    = {Physics-informed machine learning},
+  journal  = {Nature Reviews Physics},
+  year     = {2021},
+  month    = {Jun},
+  day      = {01},
+  volume   = {3},
+  number   = {6},
+  pages    = {422-440},
+  abstract = {Despite great progress in simulating multiphysics problems using the numerical discretization of partial differential equations (PDEs), one still cannot seamlessly incorporate noisy data into existing algorithms, mesh generation remains complex, and high-dimensional problems governed by parameterized PDEs cannot be tackled. Moreover, solving inverse problems with hidden physics is often prohibitively expensive and requires different formulations and elaborate computer codes. Machine learning has emerged as a promising alternative, but training deep neural networks requires big data, not always available for scientific problems. Instead, such networks can be trained from additional information obtained by enforcing the physical laws (for example, at random points in the continuous space-time domain). Such physics-informed learning integrates (noisy) data and mathematical models, and implements them through neural networks or other kernel-based regression networks. Moreover, it may be possible to design specialized network architectures that automatically satisfy some of the physical invariants for better accuracy, faster training and improved generalization. Here, we review some of the prevailing trends in embedding physics into machine learning, present some of the current capabilities and limitations and discuss diverse applications of physics-informed learning both for forward and inverse problems, including discovering hidden physics and tackling high-dimensional problems.},
+  issn     = {2522-5820},
+  doi      = {10.1038/s42254-021-00314-5},
+  url      = {https://doi.org/10.1038/s42254-021-00314-5}
+}
+
+@article{Gurevich_Golden_Reinbold_Grigoriev_2024,
+  title   = {Learning fluid physics from highly turbulent data using sparse physics-informed discovery of empirical relations (SPIDER)},
+  volume  = {996},
+  doi     = {10.1017/jfm.2024.813},
+  journal = {Journal of Fluid Mechanics},
+  author  = {Gurevich, Daniel R. and Golden, Matthew R. and Reinbold, Patrick A.K. and Grigoriev, Roman O.},
+  year    = {2024},
+  pages   = {A25}
+}
+
+@article{yokokura2026symmetryinformedtermfilteringcontinuum,
+  title         = {Symmetry-Informed Term Filtering for Continuum Equation Discovery},
+  author        = {Junya Yokokura and Kazumasa A. Takeuchi},
+  year          = {2026},
+  eprint        = {2604.01592},
+  archiveprefix = {arXiv},
+  primaryclass  = {cond-mat.stat-mech},
+  url           = {https://arxiv.org/abs/2604.01592}
+}
+
+
+@article{messenger2021weak,
+  author   = {Messenger, Daniel A. and Bortz, David M.},
+  title    = {Weak SINDy: Galerkin-Based Data-Driven Model Selection},
+  journal  = {Multiscale Modeling \& Simulation},
+  volume   = {19},
+  number   = {3},
+  pages    = {1474-1497},
+  year     = {2021},
+  doi      = {10.1137/20M1343166},
+  url      = {https://doi.org/10.1137/20M1343166},
+  eprint   = {https://doi.org/10.1137/20M1343166},
+  abstract = { We present a novel weak formulation and discretization for discovering governing equations from noisy measurement data. This method of learning differential equations from data fits into a new class of algorithms that replace pointwise derivative approximations with linear transformations and variance reduction techniques. Compared to the standard SINDy algorithm presented in [S. L. Brunton, J. L. Proctor, and J. N. Kutz, Proc. Natl. Acad. Sci. USA, 113 (2016), pp. 3932--3937], our so-called weak SINDy (WSINDy) algorithm allows for reliable model identification from data with large noise (often with ratios greater than 0.1) and reduces the error in the recovered coefficients to enable accurate prediction. Moreover, the coefficient error scales linearly with the noise level, leading to high-accuracy recovery in the low-noise regime. Altogether, WSINDy combines the simplicity and efficiency of the SINDy algorithm with the natural noise reduction of integration, as demonstrated in [H. Schaeffer and S. G. McCalla, Phys. Rev. E, 96 (2017), 023302], to arrive at a robust and accurate method of sparse recovery. }
+}
+
+@article{equivariantNN,
+  author   = {Bronstein, Michael M. and Bruna, Joan and LeCun, Yann and Szlam, Arthur and Vandergheynst, Pierre},
+  journal  = {IEEE Signal Processing Magazine},
+  title    = {Geometric Deep Learning: Going beyond Euclidean data},
+  year     = {2017},
+  volume   = {34},
+  number   = {4},
+  pages    = {18-42},
+  keywords = {Convolution;Computational modeling;Euclidean distance;Machine learning;Convolutional codes;Social network services;Computer architecture},
+  doi      = {10.1109/MSP.2017.2693418}
+}
