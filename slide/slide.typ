@@ -59,7 +59,10 @@
 
 #slide[
   #align(center)[#box(height: 100%)[
-      #qr-code("https://github.com/JyJyJcr/apoblast-handson/blob/main/slide/slide.pdf", height: auto)
+      #link("https://github.com/JyJyJcr/apoblast-handson/blob/main/slide/slide.pdf")[#qr-code(
+        "https://github.com/JyJyJcr/apoblast-handson/blob/main/slide/slide.pdf",
+        height: auto,
+      )]
       スライドリンク
     ]
   ]
